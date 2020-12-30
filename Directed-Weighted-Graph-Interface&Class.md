@@ -1,9 +1,7 @@
 # **Class implementation: DiGraph**
 This interface represents a directional weighted graph.
 
-The interface has a road-system or communication network in mind- and supports a large number of nodes (over 100,000).
-
-The implementation is based on an efficient compact representation.
+The interface has a road-system or communication network in mind- and supports a large number of nodes (over 100,000). The implementation is based on an efficient compact representation. 
 
 ## **# List of functions:**
 
