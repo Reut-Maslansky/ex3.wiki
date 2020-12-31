@@ -1,1 +1,3 @@
-Interface: directed_weighted_graph
+# Hello and welcome to our OOP Project! <br />
+In this assignment, we have created a directed weighted graph using Python.<br />
+We have implemented two classes, one that creates the graph and the other is responsible for algorithms performed on the graph itself.<br />
