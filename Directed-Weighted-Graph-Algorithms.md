@@ -67,4 +67,5 @@ and also an ordered list of nodes. id1 🡪 n1 🡪 n2 🡪…🡪 id2.
 > Plots the graph.
 > > If the nodes have a position, the nodes will be placed there.
 > > Otherwise, they will be placed in a random but elegant manner.
-> <a href="https://ibb.co/PDQ3sxY"><img src="https://i.ibb.co/Vwmr0VN/plot.jpg" alt="plot" border="0"></a>
+<br />
+<a href="https://ibb.co/PDQ3sxY"><img src="https://i.ibb.co/Vwmr0VN/plot.jpg" alt="plot" border="0"></a>
