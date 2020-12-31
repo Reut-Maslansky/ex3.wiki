@@ -4,7 +4,7 @@ This class represents a directional weighted graph.
 
 The class has a road-system or communication network in mind- and supports a large number of nodes (over 100,000). The implementation is based on an efficient compact representation. 
 
-## ** List of functions:**
+## List of functions:
 
 **get_node(self, id: int) -> Node:** returns the node_data by the node_id, null if none.
 
