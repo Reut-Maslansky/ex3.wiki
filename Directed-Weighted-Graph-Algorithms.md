@@ -52,7 +52,7 @@ and also an ordered list of nodes. id1 🡪 n1 🡪 n2 🡪…🡪 id2.
 > > After this we will "reverse" the graph's edges and will send the node to BFS one more time.
 > > Finally, we merge the lists and return the union.  
 
-** connected_components(self) -> List[list]:** 
+**connected_components(self) -> List[list]:** 
 > Returns the Strongly Connected Component(SCC) in the graph, in a form of a list.
 
 **save_to_json(self, file_name: str) -> bool:** 
