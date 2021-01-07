@@ -33,7 +33,7 @@
 | ***load the file*** | 0.0009s | 0.0049 | 0.0712s | 0.3700s | 6.076s |
 | ***Shortest_path()*** | 0.0s | 0.0056 | 0.787s | 8.08s | 17.543s |
 | ***connected_component(node_id)*** | 0.0313s | 0.1962s | 0.572s | 0.6599s | 0.0s |
-| ***connected_components()*** | 0.0s | 0.0625s | 0.28s | 6.755s | 60.453s |
+| ***connected_components()*** | 0.0s | 0.002s | 0.083s | 0.88s | 3.251s |
 
 ***
 ### networkx:
