@@ -1,6 +1,7 @@
-## This page present results of test comparisons of 3 methods implemented by us (in Java and Python) and Networkx library.
+# Java - Python - NetworkX Comparisons
+### This page presents results of test comparisons of 3 methods implemented by us (in Java and Python) and Networkx library.
 ***
-### There is 3 functions that will be compare:
+### There is 3 functions that will be compared:
 * ***Shortest_path()*** - returns the length of the shortest path between id1 to id2, and also an ordered list of nodes. id1 🡪 n1 🡪 n2 🡪…🡪 id2.</br >
 * ***connected_component(node_id)*** - Finds the Strongly Connected Component(SCC) that node id is a part of and return the list of nodes in the SCC.</br >
 * ***connected_components()*** - Returns the Strongly Connected Component(SCC) in the graph, in a form of a list.</br >
@@ -15,8 +16,18 @@
 * **RAM Memory:** RAM 16GB
 * **Operation system:** Microsoft Windows 10 HOME
 * **Processor:** Intel(R) Core(TM) i7-8550U @ 1.80GHz, 1992 Mhz, 4 Core(s)
-
 ***
+
+
+
+### **Working environment:**
+To compare fairly between the graphs, we generated 5 different weighted directed graphs in Java eclipse and saved them in a JSON formatted file.</br >
+Using our written JSON load function we initialized our graph to be the same one in each environment.</br >
+These graphs are **different** from the graphs we have been asked to check but indeed match the first requirement.</br >
+10^6, 10^4, 10^4, 10^2 nodes, with randomly connected edges between each node.</br >
+</br >
+***
+
 ### Java:
 | | V:100 , E:25 | V:1,000 , E:250 | V:10,000 , E:5000 | V:100,000 , E:2,000 | V:1,000,000 , E: 1,000 |
 | --- | --- | --- | --- | --- | --- |
