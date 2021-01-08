@@ -19,13 +19,15 @@
 ***
 
 
-
 ### **Working environment:**
 To compare fairly between the graphs, we generated 5 different weighted directed graphs in Java eclipse and saved them in a JSON formatted file.</br >
+
 Using our written JSON load function we initialized our graph to be the same one in each environment.</br >
+
 These graphs are **different** from the graphs we have been asked to check but indeed match the first requirement.</br >
+
 10^6, 10^4, 10^4, 10^2 nodes, with randomly connected edges between each node.</br >
-</br >
+
 ***
 
 ### Java:
