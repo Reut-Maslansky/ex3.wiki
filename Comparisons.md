@@ -35,7 +35,7 @@ These graphs are **different** from the graphs we have been asked to check but i
 | ***load the file*** | 0.09s | 0.136s | 0.203s | 0.33s | 2.668s |
 | ***Shortest_path()*** | 0.011s | 0.031s | 0.185s | 1.375s | 31.128s |
 | ***connected_component(node_id)*** | 0.033s | 0.114s | 0.63s | 0.24s | 37.986s |
-| ***connected_components()*** | 0.021s | 0.297s | 6.688s | 31.72s | 221.456s |
+| ***connected_components()*** | 0.021s | 0.297s | 6.688s | 31.72s | 50.456s |
 
 ***
 
@@ -56,9 +56,16 @@ These graphs are **different** from the graphs we have been asked to check but i
 | ***connected_components()*** | 0.0s | 0.0s | 0.0s | 0.369s | 4.9685s |
 
 ***
+<a href="https://ibb.co/JKkzQBX"><img src="https://i.ibb.co/Qfm6dbs/cc.jpg" alt="cc" border="0"></a>
+***
+<a href="https://ibb.co/thrVP6r"><img src="https://i.ibb.co/N3BcnqB/ccs.jpg" alt="ccs" border="0"></a>
+***
+<a href="https://ibb.co/1fZZ7Rc"><img src="https://i.ibb.co/gMyymtY/sh.jpg" alt="sh" border="0"></a>
+***
 
 ### Graph with 100 nodes: </br >
 (<a href="https://ibb.co/0hbgdyv"><img src="https://i.ibb.co/Hn8WkT3/100-nodes.jpg" alt="100-nodes" border="0"></a>)
 
 ### Graph with 1000 nodes: </br >
 (<a href="https://ibb.co/kBg04NN"><img src="https://i.ibb.co/wgNCS55/1000-nodes.jpg" alt="1000-nodes" border="0"></a>)
+***
